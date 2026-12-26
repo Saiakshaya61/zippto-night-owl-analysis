@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 # Load dashboard data
-df = pd.read_csv("zippto_dashboard_data.csv")
+df = pd.read_csv("zippto_dashboard_data.csv.gz", compression="gzip")
 df["created_at"] = pd.to_datetime(df["created_at"])
 
 # Dashboard heading
