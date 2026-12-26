@@ -189,7 +189,7 @@ hr {
 @st.cache_data
 def load_data():
 
-    orders = pd.read_csv("zippto_dashboard_data.csv")
+    orders = pd.read_csv("zippto_dashboard_data.csv.gz", compression="gzip")
     refunds = pd.read_csv("zippto_refunds_dashboard.csv")
     experiment = pd.read_csv("zippto_experiment_dashboard.csv")
 
